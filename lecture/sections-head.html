@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <!-- применяем стили прописываем в head -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sections</title>
+    <style>
+      img {
+        height: 20px;
+        width: 20px;
+      }
+      a {
+        color: #034652;
+      }
+      body {
+        background-color: hwb(245 82% 9%);
+        color: #2f0909;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+        margin: 10px;
+      }
+
+      #contacts {
+        padding: 20px;
+        background: hwb(9 74% 0%);
+        border-radius: 50px;
+        border: 5px solid #8d0d0d;
+      }
+
+      table {
+        color: #410b0b;
+      }
+      .whatsapp-link {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        color: #155f3b;
+      }
+    </style>
+  </head>
+  <!-- <body bgcolor="skyblue"> -->
+  <body>
+    <header>
+      <a href="/lecture/index.html">Главная</a>
+      <br />
+      <a href="mailto:smart.castle.school@gmail.com">Написать нам</a><br />
+      <a href="tel:+77771234567">Позвоните нам</a><br />
+      <a href="http://wa.me/77771234567">Напишите в WhatsApp</a>
+    </header>
+    <main>
+      <h1>Разделы страницы Sections-style</h1>
+      <section>
+        <h2>О нас</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum,
+          dolores!
+        </p>
+        <h3 id="table">Таблица</h3>
+        <table border="3">
+          <tr>
+            <th>Город</th>
+            <th>Область</th>
+            <th>Население (млн ч.)</th>
+          </tr>
+          <tr>
+            <td>Алматы</td>
+            <td>ГРЗ</td>
+            <td>2500</td>
+          </tr>
+          <tr>
+            <td>Актау</td>
+            <td>Мангыстау</td>
+            <td>200</td>
+          </tr>
+          <tr>
+            <td>Туркестан</td>
+            <td>ЮКО</td>
+            <td>2000</td>
+          </tr>
+        </table>
+      </section>
+      <section>
+        <h2>Form</h2>
+        <form>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Ваше имя" />
+
+          <br />
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+          />
+          <br />
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message"></textarea>
+          <br />
+          <button type="submit">Отправить</button>
+        </form>
+        <br />
+      </section>
+      <section id="contacts">
+        <h2>Контакты</h2>
+        <a href="http://wa.me/77771234567" class="whatsapp-link">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/073/542/153/small/transparent-and-white-whatsapp-logo-icon-vector.jpg"
+          />
+          Напишите в WhatsApp
+        </a>
+        <br />
+        <a href="http://wa.me/77771234567" class="whatsapp-link">
+          <img src="/images/WhatsApp.svg.webp" />
+          Напишите в WhatsApp
+        </a>
+      </section>
+    </main>
+    <footer>
+      <hr />
+
+      <a href="/lecture/index.html">Главная</a>
+      <br />
+      <a href="mailto:smart.castle.school@gmail.com">Написать нам</a><br />
+      <a href="tel:+77771234567">Позвоните нам</a><br />
+      <a href="http://wa.me/77771234567">Напишите в WhatsApp</a>
+    </footer>
+  </body>
+</html>
